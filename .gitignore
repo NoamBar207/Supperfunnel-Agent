@@ -1,0 +1,17 @@
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.local
+.env.*.local
+.cache
+.DS_Store
+*.log
+coverage
+.vite
+*.tsbuildinfo
+serviceAccount*.json
+firebase-service-account.json
+*-service-account.json
+.firebase
